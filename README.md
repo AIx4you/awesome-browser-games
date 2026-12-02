@@ -72,17 +72,21 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [0h h1](https://0hh1.com/) - Lovely little logic puzzle by Q42.
 - [0h h0](https://0hn0.com/) - Companion puzzle game to 0h h1.
 - [A Dark Room](http://adarkroom.doublespeakgames.com/) - Minimalist text adventure that evolves into something much bigger.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Physics railway bridge-building sim with timber, rope, iron, and steel, stress colours, slow-motion break replays, 60 levels across 5 railway lines, sandbox, daily level, and editor.
 
 ### Strategy
 
 - [Freeciv-web](https://www.freecivweb.org/) - Turn-based strategy game, Civilization clone for the browser.
 - [An efficient micro](https://github.com/hughsk/ludum-dare-27) - Small but speedy arcade shooter.
 - [Last Colony](https://www.adityaravishankar.com/projects/games/lastcolony/) - RTS game with single-player campaign and multiplayer.
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/) - 3D warship builder and space auto-battler with 289 parts in 41 kinds, 30 hulls across 6 classes, a 1,000-place ladder, and AUTO DESIGN.
 
 ### Arcade
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - Arena brawler where you only move and a chained iron ball swings itself, featuring 26 cards, 8 waves plus the Scarecrow King, and 10 nights.
+- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - Space survivor-like roguelite where orbiting worlds whip around as weapons with alignment beams, 5 epochs and 5 bosses, daily runs, and endless mode.
 
 ### RPG
 
